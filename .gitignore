@@ -1,0 +1,25 @@
+# Build output
+target/
+build/
+*.class
+HELP.md
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Secrets & local config
+.env
+*.env
+application-local.yml
+application-local.properties
+.claude/settings.local.json
+
+# Logs & OS junk
+*.log
+Thumbs.db
+.DS_Store
+
